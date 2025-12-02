@@ -1,0 +1,8 @@
+/node_modules
+/dist
+/build
+node_modules
+worship-electron/node_modules
+worship-electron/dist
+.DS_Store
+/.env
